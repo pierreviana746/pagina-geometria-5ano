@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formas Geométricas Planas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Geometria para o 5º Ano: Formas Planas</h1>
+  </header>
+
+  <main>
+    <section class="apresentacao">
+      <img src="imagens/formas.png" alt="Formas geométricas coloridas" class="imagem">
+      <p>
+        A geometria é uma parte da matemática que estuda as formas, tamanhos e posições dos objetos. 
+        No 5º ano, aprendemos sobre as <strong>formas geométricas planas</strong>, que são aquelas que têm apenas largura e altura.
+      </p>
+      <p>
+        Vamos conhecer algumas formas geométricas planas muito importantes!
+      </p>
+    </section>
+
+    <section class="topicos">
+      <h2>🔶 Formas Geométricas Principais</h2>
+      <ul>
+        <li><strong>Triângulo:</strong> tem 3 lados.</li>
+        <li><strong>Quadrado:</strong> tem 4 lados iguais e 4 ângulos retos.</li>
+        <li><strong>Retângulo:</strong> tem lados opostos iguais e 4 ângulos retos.</li>
+        <li><strong>Círculo:</strong> é redondo e não tem lados.</li>
+        <li><strong>Trapézio:</strong> tem 4 lados, sendo dois paralelos.</li>
+        <li><strong>Losango:</strong> tem 4 lados iguais, mas os ângulos não são retos.</li>
+      </ul>
+    </section>
+
+    <section class="leitura-extra">
+      <p>Quer explorar mais sobre geometria? Acesse este conteúdo especial:</p>
+      <a href="https://www.todamateria.com.br/formas-geometricas/" target="_blank">
+        www.todamateria.com.br/formas-geometricas/
+      </a>
+    </section>
+ <div class="center">
+  <a href="quiz.html" class="btn-link">Fazer Quiz de Geometria</a>
+</div>
+
+  </main>
+
+  <footer>
+    <p><strong>Desenvolvido por:</strong> Fancisco Pierre - 5º Ano do Ensino Fundamental</p>
+    <p><strong>Referência:</strong> Toda Matéria. Formas Geométricas. Acesso em setembro de 2025.</p>
+  </footer>
+
+</body>
+</html>
