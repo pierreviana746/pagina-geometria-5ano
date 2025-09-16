@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz - Formas Geométricas</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header>
+    <h1>Quiz: Figuras Geométricas</h1>
+  </header>
+
+  <main>
+    <section class="quiz-container" id="quiz">
+      <!-- O quiz será carregado aqui pelo script.js -->
+    </section>
+
+    <section id="resultado" class="resultado"></section>
+
+    <div class="center">
+      <a href="index.html" class="btn-link">Voltar à Página Principal</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>Atividade de Matemática – 5º Ano • Desenvolvido por Francisco Pierre</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
