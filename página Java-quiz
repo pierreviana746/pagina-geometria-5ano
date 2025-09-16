@@ -1,0 +1,98 @@
+const quizData = [
+  {
+    pergunta: "1. Quantos lados tem um triângulo?",
+    opcoes: ["2", "3", "4", "5"],
+    correta: "3"
+  },
+  {
+    pergunta: "2. Qual dessas formas tem todos os lados e ângulos iguais?",
+    opcoes: ["Retângulo", "Quadrado", "Trapézio", "Losango"],
+    correta: "Quadrado"
+  },
+  {
+    pergunta: "3. Qual figura é completamente redonda e não tem lados?",
+    opcoes: ["Círculo", "Triângulo", "Quadrado", "Losango"],
+    correta: "Círculo"
+  },
+  {
+    pergunta: "4. Qual dessas figuras tem exatamente dois lados paralelos?",
+    opcoes: ["Retângulo", "Losango", "Trapézio", "Pentágono"],
+    correta: "Trapézio"
+  },
+  {
+    pergunta: "5. O que diferencia um retângulo de um quadrado?",
+    opcoes: [
+      "O retângulo tem lados iguais",
+      "O quadrado tem lados diferentes",
+      "O retângulo tem lados opostos iguais",
+      "O retângulo é redondo"
+    ],
+    correta: "O retângulo tem lados opostos iguais"
+  }
+];
+
+const quizContainer = document.getElementById("quiz");
+const resultado = document.getElementById("resultado");
+
+let respostas = [];
+
+quizData.forEach((item, index) => {
+  const questionDiv = document.createElement("div");
+  questionDiv.classList.add("question");
+
+  const titulo = document.createElement("h3");
+  titulo.textContent = item.pergunta;
+  questionDiv.appendChild(titulo);
+
+  const optionsDiv = document.createElement("div");
+  optionsDiv.classList.add("options");
+
+  item.opcoes.forEach(opcao => {
+    const label = document.createElement("label");
+    const radio = document.createElement("input");
+    radio.type = "radio";
+    radio.name = `questao${index}`;
+    radio.value = opcao;
+
+    radio.addEventListener("change", () => {
+      respostas[index] = opcao;
+    });
+
+    label.appendChild(radio);
+    label.append(` ${opcao}`);
+    optionsDiv.appendChild(label);
+  });
+
+  questionDiv.appendChild(optionsDiv);
+  quizContainer.appendChild(questionDiv);
+});
+
+const botaoFinalizar = document.createElement("button");
+botaoFinalizar.textContent = "Finalizar Quiz";
+botaoFinalizar.classList.add("btn-link");
+botaoFinalizar.addEventListener("click", finalizarQuiz);
+
+quizContainer.appendChild(botaoFinalizar);
+
+function finalizarQuiz() {
+  let pontos = 0;
+
+  quizData.forEach((item, index) => {
+    if (respostas[index] === item.correta) {
+      pontos++;
+    }
+  });
+
+  resultado.innerHTML = `Você acertou <strong>${pontos}</strong> de ${quizData.length} perguntas.`;
+
+  if (pontos === quizData.length) {
+    resultado.innerHTML += "<br>🎉 Parabéns! Você sabe tudo sobre formas geométricas!";
+  } else if (pontos >= 3) {
+    resultado.innerHTML += "<br>😊 Muito bem! Continue estudando para acertar todas.";
+  } else {
+    resultado.innerHTML += "<br>📘 Que tal revisar o conteúdo e tentar novamente?";
+  }
+
+  // Rola até o resultado
+  resultado.scrollIntoView({ behavior: "smooth" });
+}
